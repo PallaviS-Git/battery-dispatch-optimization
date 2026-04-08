@@ -1,0 +1,4084 @@
+{
+    "revenue_summary": {
+        "historical": 4851225.73432,
+        "perfect": 8058419.015670001,
+        "gap": 3207193.2813500008
+    },
+    "top_intervals": [
+        {
+            "START_DATETIME": "2026-01-26 20:35:00",
+            "PRICE_ENERGY": 20300.0
+        },
+        {
+            "START_DATETIME": "2026-01-26 20:35:00",
+            "PRICE_ENERGY": 20300.0
+        },
+        {
+            "START_DATETIME": "2026-01-26 20:40:00",
+            "PRICE_ENERGY": 20300.0
+        },
+        {
+            "START_DATETIME": "2026-01-26 20:40:00",
+            "PRICE_ENERGY": 20300.0
+        },
+        {
+            "START_DATETIME": "2026-01-26 20:45:00",
+            "PRICE_ENERGY": 20300.0
+        }
+    ],
+    "dispatch_analysis": [
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:00:00",
+            "expected": 0.04935,
+            "cleared": 0.08046,
+            "dispatch_gap": -0.031110000000000006
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:05:00",
+            "expected": 0.01212,
+            "cleared": 0.02618,
+            "dispatch_gap": -0.014059999999999998
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:20:00",
+            "expected": 0.02736,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02736
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:35:00",
+            "expected": 0.0,
+            "cleared": 0.01486,
+            "dispatch_gap": -0.01486
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:45:00",
+            "expected": 0.0,
+            "cleared": 0.01953,
+            "dispatch_gap": -0.01953
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:50:00",
+            "expected": 0.0,
+            "cleared": 0.01859,
+            "dispatch_gap": -0.01859
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 04:55:00",
+            "expected": 0.81986,
+            "cleared": 0.0,
+            "dispatch_gap": 0.81986
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:05:00",
+            "expected": 0.0,
+            "cleared": 0.02779,
+            "dispatch_gap": -0.02779
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:10:00",
+            "expected": 0.6747,
+            "cleared": 1.55022,
+            "dispatch_gap": -0.87552
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:15:00",
+            "expected": 0.67512,
+            "cleared": 0.03565,
+            "dispatch_gap": 0.6394700000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:20:00",
+            "expected": 0.80435,
+            "cleared": 1.67412,
+            "dispatch_gap": -0.86977
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:25:00",
+            "expected": 0.14207,
+            "cleared": 0.02905,
+            "dispatch_gap": 0.11302000000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:30:00",
+            "expected": 0.02385,
+            "cleared": 0.03513,
+            "dispatch_gap": -0.011280000000000002
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:40:00",
+            "expected": 0.98314,
+            "cleared": 0.0,
+            "dispatch_gap": 0.98314
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:45:00",
+            "expected": 1.04657,
+            "cleared": 0.88491,
+            "dispatch_gap": 0.16166000000000003
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:50:00",
+            "expected": 4.54875,
+            "cleared": 3.79548,
+            "dispatch_gap": 0.7532700000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 05:55:00",
+            "expected": 4.0204,
+            "cleared": 3.88836,
+            "dispatch_gap": 0.13204000000000038
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:00:00",
+            "expected": 0.40369,
+            "cleared": 0.04862,
+            "dispatch_gap": 0.35507
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:05:00",
+            "expected": 0.04032,
+            "cleared": 0.04355,
+            "dispatch_gap": -0.0032299999999999968
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:10:00",
+            "expected": 0.74692,
+            "cleared": 0.0,
+            "dispatch_gap": 0.74692
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:15:00",
+            "expected": 0.04976,
+            "cleared": 0.0,
+            "dispatch_gap": 0.04976
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:25:00",
+            "expected": 0.0,
+            "cleared": 0.02902,
+            "dispatch_gap": -0.02902
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:30:00",
+            "expected": 0.00658,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00658
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:40:00",
+            "expected": 0.53439,
+            "cleared": 0.0,
+            "dispatch_gap": 0.53439
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:45:00",
+            "expected": 0.43636,
+            "cleared": 0.85175,
+            "dispatch_gap": -0.41539
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:50:00",
+            "expected": 0.6493,
+            "cleared": 0.89586,
+            "dispatch_gap": -0.24656
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 06:55:00",
+            "expected": 0.0,
+            "cleared": 0.02011,
+            "dispatch_gap": -0.02011
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:00:00",
+            "expected": 0.03772,
+            "cleared": 0.0,
+            "dispatch_gap": 0.03772
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:05:00",
+            "expected": 0.0,
+            "cleared": 0.00497,
+            "dispatch_gap": -0.00497
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:10:00",
+            "expected": 0.0,
+            "cleared": 0.03568,
+            "dispatch_gap": -0.03568
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:15:00",
+            "expected": 0.00198,
+            "cleared": 0.04739,
+            "dispatch_gap": -0.04541
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:20:00",
+            "expected": 0.02243,
+            "cleared": 0.04934,
+            "dispatch_gap": -0.026910000000000003
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:25:00",
+            "expected": 0.01489,
+            "cleared": 0.04934,
+            "dispatch_gap": -0.03445
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:50:00",
+            "expected": 0.02237,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02237
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 07:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:10:00",
+            "expected": 0.0614,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0614
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 08:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 09:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 10:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 11:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:30:00",
+            "expected": 0.0,
+            "cleared": 0.20589,
+            "dispatch_gap": -0.20589
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:35:00",
+            "expected": 0.68991,
+            "cleared": 0.0,
+            "dispatch_gap": 0.68991
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 12:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:40:00",
+            "expected": 2.12062,
+            "cleared": 3.12621,
+            "dispatch_gap": -1.0055899999999998
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:45:00",
+            "expected": 0.95921,
+            "cleared": 0.0,
+            "dispatch_gap": 0.95921
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 13:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:10:00",
+            "expected": 0.23596,
+            "cleared": 0.0,
+            "dispatch_gap": 0.23596
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:20:00",
+            "expected": 0.0,
+            "cleared": 0.01695,
+            "dispatch_gap": -0.01695
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:30:00",
+            "expected": 0.086,
+            "cleared": 0.041,
+            "dispatch_gap": 0.04499999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:35:00",
+            "expected": 0.12523,
+            "cleared": 0.07742,
+            "dispatch_gap": 0.047810000000000005
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:40:00",
+            "expected": 0.01535,
+            "cleared": 0.0,
+            "dispatch_gap": 0.01535
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:50:00",
+            "expected": 0.00556,
+            "cleared": 0.05869,
+            "dispatch_gap": -0.05313
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 14:55:00",
+            "expected": 0.02675,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02675
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:15:00",
+            "expected": 0.0,
+            "cleared": 0.02378,
+            "dispatch_gap": -0.02378
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:20:00",
+            "expected": 0.09487,
+            "cleared": 0.06272,
+            "dispatch_gap": 0.03215
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:25:00",
+            "expected": 0.0,
+            "cleared": 0.05785,
+            "dispatch_gap": -0.05785
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:30:00",
+            "expected": 0.01236,
+            "cleared": 0.03876,
+            "dispatch_gap": -0.026400000000000003
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:35:00",
+            "expected": 0.0,
+            "cleared": 0.0568,
+            "dispatch_gap": -0.0568
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:45:00",
+            "expected": 0.0,
+            "cleared": 0.0551,
+            "dispatch_gap": -0.0551
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:50:00",
+            "expected": 0.0,
+            "cleared": 0.07471,
+            "dispatch_gap": -0.07471
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 15:55:00",
+            "expected": 0.10717,
+            "cleared": 0.06076,
+            "dispatch_gap": 0.04641
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:00:00",
+            "expected": 0.0,
+            "cleared": 0.0338,
+            "dispatch_gap": -0.0338
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:05:00",
+            "expected": 0.0,
+            "cleared": 0.07314,
+            "dispatch_gap": -0.07314
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:10:00",
+            "expected": 0.0,
+            "cleared": 0.07304,
+            "dispatch_gap": -0.07304
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:30:00",
+            "expected": 0.0217,
+            "cleared": 0.0649,
+            "dispatch_gap": -0.0432
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:35:00",
+            "expected": 0.10453,
+            "cleared": 0.05035,
+            "dispatch_gap": 0.05418
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:40:00",
+            "expected": 0.0,
+            "cleared": 0.07064,
+            "dispatch_gap": -0.07064
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:45:00",
+            "expected": 0.09254,
+            "cleared": 0.0,
+            "dispatch_gap": 0.09254
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 16:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:15:00",
+            "expected": 0.14812,
+            "cleared": 0.05485,
+            "dispatch_gap": 0.09326999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:20:00",
+            "expected": 0.02939,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02939
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:30:00",
+            "expected": 0.05847,
+            "cleared": 0.07916,
+            "dispatch_gap": -0.020689999999999993
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:35:00",
+            "expected": 0.0,
+            "cleared": 0.08193,
+            "dispatch_gap": -0.08193
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:40:00",
+            "expected": 0.0,
+            "cleared": 0.07544,
+            "dispatch_gap": -0.07544
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:45:00",
+            "expected": 0.09676,
+            "cleared": 0.06368,
+            "dispatch_gap": 0.03308
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:50:00",
+            "expected": 0.09066,
+            "cleared": 0.07134,
+            "dispatch_gap": 0.019320000000000004
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 17:55:00",
+            "expected": 0.0,
+            "cleared": 0.07537,
+            "dispatch_gap": -0.07537
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:00:00",
+            "expected": 3.34749,
+            "cleared": 3.27512,
+            "dispatch_gap": 0.07237000000000027
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:05:00",
+            "expected": 3.30154,
+            "cleared": 3.28947,
+            "dispatch_gap": 0.012070000000000025
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:10:00",
+            "expected": 0.16207,
+            "cleared": 0.06335,
+            "dispatch_gap": 0.09871999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:15:00",
+            "expected": 8.87668,
+            "cleared": 8.77193,
+            "dispatch_gap": 0.10475000000000101
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:20:00",
+            "expected": 17.54163,
+            "cleared": 17.54386,
+            "dispatch_gap": -0.0022299999999972897
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:25:00",
+            "expected": 7.12355,
+            "cleared": 11.91662,
+            "dispatch_gap": -4.79307
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:30:00",
+            "expected": 3.42127,
+            "cleared": 5.41174,
+            "dispatch_gap": -1.9904700000000002
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:35:00",
+            "expected": 10.99022,
+            "cleared": 7.25196,
+            "dispatch_gap": 3.7382600000000004
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:40:00",
+            "expected": 13.9313,
+            "cleared": 13.86716,
+            "dispatch_gap": 0.06414000000000009
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:45:00",
+            "expected": 17.51182,
+            "cleared": 17.53985,
+            "dispatch_gap": -0.02803000000000111
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:50:00",
+            "expected": 17.47691,
+            "cleared": 17.54194,
+            "dispatch_gap": -0.06503000000000014
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 18:55:00",
+            "expected": 15.35033,
+            "cleared": 17.54386,
+            "dispatch_gap": -2.193529999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:00:00",
+            "expected": 15.35328,
+            "cleared": 17.50694,
+            "dispatch_gap": -2.1536600000000004
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:05:00",
+            "expected": 17.47071,
+            "cleared": 17.50694,
+            "dispatch_gap": -0.03622999999999976
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:10:00",
+            "expected": 13.16394,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.006050000000000111
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:15:00",
+            "expected": 13.20974,
+            "cleared": 13.14363,
+            "dispatch_gap": 0.06611000000000011
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:20:00",
+            "expected": 17.52088,
+            "cleared": 17.53274,
+            "dispatch_gap": -0.011860000000002202
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:25:00",
+            "expected": 17.40896,
+            "cleared": 17.46117,
+            "dispatch_gap": -0.05220999999999876
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:30:00",
+            "expected": 17.3724,
+            "cleared": 17.40252,
+            "dispatch_gap": -0.030120000000000147
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:35:00",
+            "expected": 17.26499,
+            "cleared": 17.38523,
+            "dispatch_gap": -0.12023999999999901
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:40:00",
+            "expected": 17.28786,
+            "cleared": 17.35637,
+            "dispatch_gap": -0.06850999999999985
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:45:00",
+            "expected": 17.3261,
+            "cleared": 17.35698,
+            "dispatch_gap": -0.030879999999999797
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:50:00",
+            "expected": 12.91891,
+            "cleared": 13.05349,
+            "dispatch_gap": -0.1345799999999997
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 19:55:00",
+            "expected": 6.62038,
+            "cleared": 7.65827,
+            "dispatch_gap": -1.03789
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:00:00",
+            "expected": 6.28754,
+            "cleared": 7.92263,
+            "dispatch_gap": -1.63509
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:05:00",
+            "expected": 6.29055,
+            "cleared": 7.8671,
+            "dispatch_gap": -1.5765500000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:10:00",
+            "expected": 13.02445,
+            "cleared": 13.05558,
+            "dispatch_gap": -0.03113000000000099
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:15:00",
+            "expected": 10.77624,
+            "cleared": 10.87719,
+            "dispatch_gap": -0.10095000000000098
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:20:00",
+            "expected": 1.8006,
+            "cleared": 4.25058,
+            "dispatch_gap": -2.44998
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:25:00",
+            "expected": 1.82773,
+            "cleared": 4.16908,
+            "dispatch_gap": -2.3413500000000003
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:30:00",
+            "expected": 4.46514,
+            "cleared": 4.44206,
+            "dispatch_gap": 0.02308000000000021
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:35:00",
+            "expected": 2.24561,
+            "cleared": 2.19298,
+            "dispatch_gap": 0.05263000000000018
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:40:00",
+            "expected": 0.08465,
+            "cleared": 0.0,
+            "dispatch_gap": 0.08465
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 20:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:00:00",
+            "expected": 0.00132,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00132
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:50:00",
+            "expected": 0.05526,
+            "cleared": 0.0,
+            "dispatch_gap": 0.05526
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 21:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:20:00",
+            "expected": 0.00088,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00088
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:50:00",
+            "expected": 0.0,
+            "cleared": 0.11968,
+            "dispatch_gap": -0.11968
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 22:55:00",
+            "expected": 0.84649,
+            "cleared": 0.92105,
+            "dispatch_gap": -0.07456000000000007
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:05:00",
+            "expected": 0.02368,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02368
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:40:00",
+            "expected": 0.00088,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00088
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-26 23:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:10:00",
+            "expected": 0.01842,
+            "cleared": 0.0,
+            "dispatch_gap": 0.01842
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:25:00",
+            "expected": 0.01053,
+            "cleared": 0.0,
+            "dispatch_gap": 0.01053
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:35:00",
+            "expected": 0.06447,
+            "cleared": 0.0,
+            "dispatch_gap": 0.06447
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:45:00",
+            "expected": 0.00789,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00789
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 00:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:05:00",
+            "expected": 0.00132,
+            "cleared": 0.0,
+            "dispatch_gap": 0.00132
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:10:00",
+            "expected": 0.01936,
+            "cleared": 0.0,
+            "dispatch_gap": 0.01936
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:15:00",
+            "expected": 0.9579,
+            "cleared": 0.3193,
+            "dispatch_gap": 0.6386000000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:35:00",
+            "expected": 0.7022,
+            "cleared": 0.95949,
+            "dispatch_gap": -0.2572899999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:40:00",
+            "expected": 0.64039,
+            "cleared": 0.0,
+            "dispatch_gap": 0.64039
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:45:00",
+            "expected": 0.49148,
+            "cleared": 0.44164,
+            "dispatch_gap": 0.049839999999999995
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:50:00",
+            "expected": 0.49919,
+            "cleared": 0.41302,
+            "dispatch_gap": 0.08617000000000002
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 01:55:00",
+            "expected": 0.10023,
+            "cleared": 0.02999,
+            "dispatch_gap": 0.07024
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:00:00",
+            "expected": 0.0221,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0221
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:05:00",
+            "expected": 0.31308,
+            "cleared": 0.0,
+            "dispatch_gap": 0.31308
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:10:00",
+            "expected": 0.18636,
+            "cleared": 0.14282,
+            "dispatch_gap": 0.043539999999999995
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:15:00",
+            "expected": 0.1902,
+            "cleared": 0.13657,
+            "dispatch_gap": 0.05363000000000001
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:20:00",
+            "expected": 0.15317,
+            "cleared": 0.1195,
+            "dispatch_gap": 0.033670000000000005
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:25:00",
+            "expected": 0.0088,
+            "cleared": 0.00689,
+            "dispatch_gap": 0.0019100000000000002
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:30:00",
+            "expected": 0.12502,
+            "cleared": 0.0869,
+            "dispatch_gap": 0.03811999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:35:00",
+            "expected": 0.08485,
+            "cleared": 0.04672,
+            "dispatch_gap": 0.03813
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:40:00",
+            "expected": 0.1089,
+            "cleared": 0.01913,
+            "dispatch_gap": 0.08976999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:45:00",
+            "expected": 0.04302,
+            "cleared": 0.02592,
+            "dispatch_gap": 0.017100000000000004
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:50:00",
+            "expected": 0.0,
+            "cleared": 0.03513,
+            "dispatch_gap": -0.03513
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 02:55:00",
+            "expected": 0.02061,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02061
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:00:00",
+            "expected": 0.05526,
+            "cleared": 0.0,
+            "dispatch_gap": 0.05526
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:20:00",
+            "expected": 0.13362,
+            "cleared": 0.05416,
+            "dispatch_gap": 0.07945999999999999
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:30:00",
+            "expected": 0.02768,
+            "cleared": 0.0,
+            "dispatch_gap": 0.02768
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:35:00",
+            "expected": 0.03912,
+            "cleared": 0.06312,
+            "dispatch_gap": -0.023999999999999994
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:40:00",
+            "expected": 0.04309,
+            "cleared": 0.01267,
+            "dispatch_gap": 0.030420000000000003
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "historical",
+            "START_DATETIME": "2026-01-27 03:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:00:00",
+            "expected": 0.04561,
+            "cleared": 0.04561,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 04:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 05:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 06:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 07:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 08:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 09:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 10:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 11:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 12:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 13:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 14:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 15:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 16:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 17:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:20:00",
+            "expected": 4.38597,
+            "cleared": 4.38597,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:25:00",
+            "expected": 2.30314,
+            "cleared": 2.30314,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:30:00",
+            "expected": 2.36623,
+            "cleared": 2.36623,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:40:00",
+            "expected": 4.38597,
+            "cleared": 4.38597,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:45:00",
+            "expected": 8.77193,
+            "cleared": 8.77193,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:50:00",
+            "expected": 4.38597,
+            "cleared": 4.38597,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 18:55:00",
+            "expected": 13.15789,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:00:00",
+            "expected": 17.05208,
+            "cleared": 17.05208,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:05:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:10:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:15:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:20:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:25:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:30:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:35:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:40:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:45:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:50:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 19:55:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:00:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:05:00",
+            "expected": 13.15789,
+            "cleared": 14.10695,
+            "dispatch_gap": -0.9490599999999993
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:10:00",
+            "expected": 12.98246,
+            "cleared": 12.98246,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:15:00",
+            "expected": 8.77193,
+            "cleared": 9.696,
+            "dispatch_gap": -0.9240700000000004
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:20:00",
+            "expected": 13.15789,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:25:00",
+            "expected": 13.15789,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:30:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:35:00",
+            "expected": 20.35954,
+            "cleared": 20.35954,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:40:00",
+            "expected": 13.15789,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:45:00",
+            "expected": 13.15789,
+            "cleared": 13.15789,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:50:00",
+            "expected": 16.70246,
+            "cleared": 16.70246,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 20:55:00",
+            "expected": 17.54386,
+            "cleared": 17.54386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:00:00",
+            "expected": 8.77193,
+            "cleared": 8.80205,
+            "dispatch_gap": -0.030120000000000147
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:05:00",
+            "expected": 8.77193,
+            "cleared": 8.77193,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:10:00",
+            "expected": 7.65922,
+            "cleared": 7.65922,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:15:00",
+            "expected": 8.48496,
+            "cleared": 8.48496,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:20:00",
+            "expected": 8.26837,
+            "cleared": 8.28811,
+            "dispatch_gap": -0.01973999999999876
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:25:00",
+            "expected": 4.37609,
+            "cleared": 5.1789,
+            "dispatch_gap": -0.80281
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:30:00",
+            "expected": 3.57329,
+            "cleared": 3.57329,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 21:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:25:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:30:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:40:00",
+            "expected": 0.28089,
+            "cleared": 0.28089,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:45:00",
+            "expected": 0.21273,
+            "cleared": 0.21273,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 22:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:05:00",
+            "expected": 0.25078,
+            "cleared": 0.25078,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-26 23:55:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:30:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:45:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:50:00",
+            "expected": 3.11904,
+            "cleared": 3.11904,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 00:55:00",
+            "expected": 0.14339,
+            "cleared": 0.14339,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:05:00",
+            "expected": 0.23628,
+            "cleared": 0.23628,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:10:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:15:00",
+            "expected": 0.3193,
+            "cleared": 0.3193,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:40:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 01:55:00",
+            "expected": 0.17994,
+            "cleared": 0.17994,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:00:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:05:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:10:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:15:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:25:00",
+            "expected": 0.04136,
+            "cleared": 0.04136,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:35:00",
+            "expected": 0.63071,
+            "cleared": 0.63071,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:40:00",
+            "expected": 0.33797,
+            "cleared": 0.33797,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:45:00",
+            "expected": 0.02592,
+            "cleared": 0.02592,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:50:00",
+            "expected": 0.4386,
+            "cleared": 0.4386,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 02:55:00",
+            "expected": 2.9161,
+            "cleared": 2.9161,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:00:00",
+            "expected": 0.56771,
+            "cleared": 0.56771,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:05:00",
+            "expected": 0.60626,
+            "cleared": 0.60626,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:10:00",
+            "expected": 0.43992,
+            "cleared": 0.43992,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:15:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:20:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:25:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:30:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:35:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:40:00",
+            "expected": 0.35365,
+            "cleared": 0.35365,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:45:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:50:00",
+            "expected": 0.0,
+            "cleared": 0.0,
+            "dispatch_gap": 0.0
+        },
+        {
+            "SCENARIO_NAME": "perfect",
+            "START_DATETIME": "2026-01-27 03:55:00",
+            "expected": 0.0,
+            "cleared": 1.14878,
+            "dispatch_gap": -1.14878
+        }
+    ],
+    "soc_stats": {
+        "min_soc": 0.0,
+        "max_soc": 477.0,
+        "avg_soc": 187.88491155516942
+    },
+    "primary_driver": "Dispatch misalignment at peak prices",
+    "secondary_factor": "Suboptimal SOC management",
+    "recommendations": [
+        {
+            "action": "Align bidding strategy to high price intervals",
+            "reasoning": "Dispatch misalignment caused revenue loss during high price periods",
+            "expected_benefit": "Capture more revenue during peak prices",
+            "tradeoff": "Potentially more battery cycling"
+        },
+        {
+            "action": "Optimize SOC management to charge before high price periods",
+            "reasoning": "SOC was not maximized during peaks",
+            "expected_benefit": "Better readiness for high revenue opportunities",
+            "tradeoff": "Slight increase in energy losses due to cycling"
+        }
+    ]
+}
